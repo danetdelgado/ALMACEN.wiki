@@ -1,4 +1,4 @@
-Modulo 2: Almacen
+# Modulo 2: Almacen
 1.       Ingreso y egreso de productos
 2.       Inventario
 3.       Alerta de stock
