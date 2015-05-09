@@ -1,0 +1,7 @@
+REQUISITO     >   TAREA       > QUIEN   > ESTADO  >    DÍA 
+_____________________________________________________________________________________________________________
+Tener todo listo e instalado.  |  Tener la documentación actualizada  |  Todos   | en progreso       | 1  2 3  4 5 6 7 
+_____________________________________________________________________________________________________________
+
+Revisión de avances y resolución de dudas.   |   Programar tareas para la semana 3 | Todos | completa 
+_____________________________________________________________________________________________________________
